@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "revision": "2026-12-13 launch defaults",
+  "values": [
+    { "key": "enemy_health_mult", "value": "1" },
+    { "key": "enemy_damage_mult", "value": "1" },
+    { "key": "spawn_interval_mult", "value": "1" },
+    { "key": "boss_health_mult", "value": "1" },
+    { "key": "boss_damage_mult", "value": "1" },
+    { "key": "quest_reward_mult", "value": "1" }
+  ]
+}
